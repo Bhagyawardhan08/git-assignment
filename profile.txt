@@ -1,2 +1,3 @@
 Name: Bhagyawardhan Singh
 City: Mumbai
+Skills: React-Native,Javascript
